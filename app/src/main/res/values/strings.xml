@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Hola Compose</string>
+    <string name="titol_salutacio">La meua primera app Compose</string>
+    <string name="etiqueta_nom">Escriu el teu nom</string>
+    <string name="pista_nom">Exemple: Naiara</string>
+    <string name="boto_saludar">Saludar</string>
+    <string name="boto_netejar">Netejar</string>
+    <string name="missatge_benvinguda">Hola, %1$s! Benvingut a Jetpack Compose!</string>
+</resources>
